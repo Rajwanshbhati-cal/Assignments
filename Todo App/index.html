@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simple Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h2>Todo List </h2>
+
+  <div id="form">
+    <input type="text" id="name" placeholder="Enter Name " />
+    <select id="result">
+      <option value="">--Result--</option>
+      <option value="Pass">Pass</option>
+      <option value="Fail">Fail</option>
+    </select>
+    <button id="add" onclick="addUser()">Add</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Result</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="todoList"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
